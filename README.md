@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://res.cloudinary.com/dvofxat7x/image/upload/v1745905076/Lenai%20Studios/banner_yexnpr.jpg"/>
+<img width="100%" src="https://s2hl4bt55gnm734v.public.blob.vercel-storage.com/images/banner-1-js-github.jpg"/>
 </div>
 
 <div align="center">
@@ -117,7 +117,7 @@
 
 <br/>
 <div align="center">
-<img width="100%" src="https://res.cloudinary.com/dvofxat7x/image/upload/v1745909991/Lenai%20Studios/banner-bottom_kaftcb.jpg"/>
+<img width="100%" src="https://s2hl4bt55gnm734v.public.blob.vercel-storage.com/images/banner-2-js-github.jpg"/>
 </div>
 
 <!--
