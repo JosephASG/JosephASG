@@ -7,7 +7,7 @@
 </div>
 <br/>
 <div align="center">
-<img width="20%" src="https://res.cloudinary.com/dvofxat7x/image/upload/v1745910067/Lenai%20Studios/bg-7_cudz9g.gif"/>
+<img width="20%" src="https://s2hl4bt55gnm734v.public.blob.vercel-storage.com/images/tesseract-gif-github-comp.gif"/>
 </div>
 <br/>
 
